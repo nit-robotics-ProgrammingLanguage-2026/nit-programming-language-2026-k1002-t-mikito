@@ -7,7 +7,37 @@ int main(void)
 {
     int mat[ROWS][COLS];
     int r, c;
+    int sum, total = 0;
     /* TODO: 3x4 の行列を読み込み、行合計・列合計・全体合計を計算して出力 */
-
+    for (r = 0; r < ROWS; r++) {
+        for (c = 0; c < COLS; c++) {
+            scanf("%d", &mat[r][c]);
+        }
+    }
+    
+    printf("row:");
+    for (r = 0; r < ROWS; r++) {
+        sum = 0;
+        for (c = 0; c < COLS; c++) {
+            sum += mat[r][c];
+        }
+        printf("%d", sum);
+        total += sum;
+    }
+    
+    printf("\n");
+    
+    printf("col:");
+    for (c = 0; c < COLS; c++) {
+        sum = 0;
+        for (r = 0; r < ROWS; r ++) {
+            sum += mat[r][c];
+        }
+        printf("%d", sum);
+    }
+    printf("\n");
+    
+    printf("sum: %d\n", total);
+    
     return 0;
 }
