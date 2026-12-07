@@ -21,7 +21,7 @@ int main(void)
         for (c = 0; c < COLS; c++) {
             sum += mat[r][c];
         }
-        printf("%d", sum);
+        printf(" %d", sum);
         total += sum;
     }
     
@@ -33,7 +33,7 @@ int main(void)
         for (r = 0; r < ROWS; r ++) {
             sum += mat[r][c];
         }
-        printf("%d", sum);
+        printf(" %d", sum);
     }
     printf("\n");
     
